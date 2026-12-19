@@ -1,6 +1,6 @@
 # Anıl Sezgin — Personal Portfolio & CV
 
-A minimalist dark-mode portfolio website and Typst CV for Anıl Sezgin, Senior AOSP & BSP Developer.
+A minimalist dark-mode portfolio website and Typst CV for Anıl Sezgin, Lead AOSP/AAOS & BSP Developer.
 
 ## Architecture
 

@@ -1,9 +1,9 @@
 {
-  "pageTitle": "Anıl Sezgin — Senior AOSP & BSP Developer",
+  "pageTitle": "Anıl Sezgin — Lead AOSP/AAOS & BSP Developer",
   "siteUrl": "https://anilsezgin.dev",
   "name": "Anıl Sezgin",
   "nameUpper": "ANIL SEZGİN",
-  "title": "Senior AOSP/AAOS & BSP Developer",
+  "title": "Lead AOSP/AAOS & BSP Developer",
   "contact": {
     "email": "anil.sezgin@outlook.com",
     "phone": "",
@@ -11,7 +11,7 @@
     "linkedinHandle": "anilsezgin",
     "location": "Gothenburg, Sweden"
   },
-  "summary": "Senior software engineer with over a decade of experience in consumer electronics, defense, and automotive. Expert in Embedded Android (AOSP/AAOS), Board Support Package (BSP) development, and QNX. Proven track record in leading platform-level software development across smartphones, tablets, defense systems, and next-generation automotive infotainment platforms.",
+  "summary": "Lead software engineer with over a decade of experience in consumer electronics, defense, and automotive. Expert in Embedded Android (AOSP/AAOS), Board Support Package (BSP) development, and QNX. Proven track record in leading platform-level software development across smartphones, tablets, defense systems, and next-generation automotive infotainment platforms.",
   "companies": [
     { "name": "Volvo Cars", "logo": "logos/volvo.jpeg", "url": "https://www.volvocars.com" },
     { "name": "HaleyTek AB", "logo": "logos/haleytek.jfif", "url": "https://www.haleytek.com" },
@@ -52,7 +52,7 @@
       "department": "BSP",
       "start": "Oct 2026",
       "end": "Present",
-      "location": "Göteborg, Sverige",
+      "location": "Gothenburg, Sweden",
       "items": [
         "Transitioned to Volvo Cars AB following Volvo Cars' in-house integration of HaleyTek AB, continuing all BSP and AAOS/IVI platform responsibilities."
       ]
@@ -63,7 +63,7 @@
       "department": "BSP",
       "start": "May 2023",
       "end": "Sep 2026",
-      "location": "Göteborg, Sverige",
+      "location": "Gothenburg, Sweden",
       "roles": [
         { "title": "Lead Software Developer", "period": "Nov 2024 — Sep 2026" },
         { "title": "Senior Software Developer", "period": "May 2023 — Oct 2024" }
@@ -87,7 +87,7 @@
       "department": "Advanced Safety / UX",
       "start": "Nov 2021",
       "end": "Apr 2023",
-      "location": "Kraków, Polska",
+      "location": "Kraków, Poland",
       "items": [
         "Development and maintenance of SWDL applications wrapping Android's Update Engine.",
         "Flashing tool implementation and maintenance wrapping fastboot and QDL.",
