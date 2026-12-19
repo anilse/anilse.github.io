@@ -11,23 +11,23 @@
     </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
-    <meta name="description" content="">
-    <meta name="keywords" content="">
-    <meta name="author" content="">
+    <title>Anıl Sezgin — Senior AOSP &amp; BSP Developer</title>
+    <meta name="description" content="Senior software engineer with over a decade of experience in consumer electronics, defense industry, and automotive. Expert in Embedded Android (AOSP/AAOS), Board Support Package (BSP) development, and QNX.">
+    <meta name="keywords" content="Anıl Sezgin, Anil Sezgin, Embedded Android (AOSP), Android Automotive (AAOS), BSP Development, Linux Device Drivers, QNX Hypervisor, OTA / SWDL, Boot Optimization, CTS/VTS Compliance, Secureboot, Qualcomm SoCs">
+    <meta name="author" content="Anıl Sezgin">
 
     <!-- Open Graph (LinkedIn, Facebook) -->
-    <meta property="og:title" content="">
-    <meta property="og:description" content="">
+    <meta property="og:title" content="Anıl Sezgin — Senior AOSP &amp; BSP Developer">
+    <meta property="og:description" content="Senior software engineer with over a decade of experience in consumer electronics, defense industry, and automotive. Expert in Embedded Android (AOSP/AAOS), Board Support Package (BSP) development, and QNX.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="">
+    <meta property="og:url" content="https://anilsezgin.dev">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="">
-    <meta name="twitter:description" content="">
+    <meta name="twitter:title" content="Anıl Sezgin — Senior AOSP &amp; BSP Developer">
+    <meta name="twitter:description" content="Senior software engineer with over a decade of experience in consumer electronics, defense industry, and automotive. Expert in Embedded Android (AOSP/AAOS), Board Support Package (BSP) development, and QNX.">
 
-    <link rel="canonical" href="">
+    <link rel="canonical" href="https://anilsezgin.dev">
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
@@ -204,7 +204,7 @@
 
             // Split summary into highlight and rest
             const summary = d.summary;
-            const yearsMatch = summary.match(/(\d+\+?\s*years)/);
+            const yearsMatch = summary.match(/(\d+\+?\s*years|over a decade)/i);
             if (yearsMatch) {
                 const parts = summary.split(yearsMatch[0]);
                 document.getElementById('home-summary').innerHTML =
@@ -218,7 +218,7 @@
             // Current role blurb
             const current = d.experience[0];
             document.getElementById('home-current').textContent =
-                `Currently building in-vehicle infotainment for Volvo Cars at ${current.company} in ${current.location.split(',')[0]}.`;
+                `Currently building in-vehicle infotainment at ${current.company} in ${current.location.split(',')[0]}.`;
 
             // Highlight tags from expertise
             const tags = d.skills.expertise.slice(0, 6);

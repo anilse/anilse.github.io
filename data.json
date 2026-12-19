@@ -25,7 +25,7 @@
       "items": [
         "Smartphones & tablets — Consumer Electronics (Vestel Electronics)",
         "FPGA-based image processing & cockpit displays — Defense (TÜBİTAK SAGE)",
-        "In-vehicle infotainment systems — Automotive (Aptiv & HaleyTek)",
+        "In-vehicle infotainment systems — Automotive (Aptiv, HaleyTek & Volvo Cars)",
         "Induction oven controllers — Consumer Electronics (Vestel Electronics)"
       ]
     },
@@ -48,13 +48,24 @@
   "experience": [
     {
       "role": "Lead Software Developer",
+      "company": "Volvo Cars AB",
+      "department": "BSP",
+      "start": "Oct 2026",
+      "end": "Present",
+      "location": "Göteborg, Sverige",
+      "items": [
+        "Transitioned to Volvo Cars AB following Volvo Cars' in-house integration of HaleyTek AB, continuing all BSP and AAOS/IVI platform responsibilities."
+      ]
+    },
+    {
+      "role": "Lead Software Developer",
       "company": "HaleyTek AB",
       "department": "BSP",
       "start": "May 2023",
-      "end": "Present",
+      "end": "Sep 2026",
       "location": "Göteborg, Sverige",
       "roles": [
-        { "title": "Lead Software Developer", "period": "Nov 2024 — Present" },
+        { "title": "Lead Software Developer", "period": "Nov 2024 — Sep 2026" },
         { "title": "Senior Software Developer", "period": "May 2023 — Oct 2024" }
       ],
       "items": [
@@ -192,42 +203,38 @@
       "url": "https://android-review.googlesource.com/c/platform/frameworks/native/+/3999033"
     }
   ],
-  "projectGroups": ["HaleyTek AB & Aptiv", "TÜBİTAK SAGE", "Vestel Electronics"],
+  "projectGroups": ["Volvo Cars AB, HaleyTek AB & Aptiv", "TÜBİTAK SAGE", "Vestel Electronics"],
   "projects": [
     {
       "name": "Volvo EX90 Infotainment",
-      "group": "HaleyTek AB & Aptiv",
+      "group": "Volvo Cars AB, HaleyTek AB & Aptiv",
       "icon": "fa-solid fa-car",
       "description": "Board bring-up and platform development for the Volvo EX90 in-vehicle infotainment system on Qualcomm SA8155.",
       "tags": ["AAOS", "QNX", "SA8155"],
-      "url": "https://www.youtube.com/watch?v=DFlFSvSeht8",
-      "cvLabel": "Volvo EX90 — IVI (BSP & AAOS)"
+      "url": "https://www.youtube.com/watch?v=DFlFSvSeht8"
     },
     {
       "name": "Volvo EX60 Infotainment",
-      "group": "HaleyTek AB & Aptiv",
+      "group": "Volvo Cars AB, HaleyTek AB & Aptiv",
       "icon": "fa-solid fa-car",
       "description": "Board bring-up and platform development for the Volvo EX60 in-vehicle infotainment system on Qualcomm SA8255.",
       "tags": ["AAOS", "QNX", "SA8255"],
-      "url": "https://www.youtube.com/watch?v=6ojkSoktx00",
-      "cvLabel": "Volvo EX60 — IVI (BSP & AAOS)"
+      "url": "https://www.youtube.com/watch?v=6ojkSoktx00"
     },
     {
       "name": "Volvo EX30 Infotainment",
-      "group": "HaleyTek AB & Aptiv",
+      "group": "Volvo Cars AB, HaleyTek AB & Aptiv",
       "icon": "fa-solid fa-car",
       "description": "Board bring-up and platform development for the Volvo EX30 in-vehicle infotainment system on Qualcomm SA8155.",
       "tags": ["AAOS", "QNX", "SA8155"],
-      "url": "https://www.youtube.com/watch?v=ghcAd_K4j2E",
-      "cvLabel": "Volvo EX30 — IVI (BSP & AAOS)"
+      "url": "https://www.youtube.com/watch?v=ghcAd_K4j2E"
     },
     {
       "name": "Cockpit HMI",
       "group": "TÜBİTAK SAGE",
       "icon": "fa-solid fa-jet-fighter",
       "description": "Extended ExoPlayer for real-time video streaming and built GStreamer-based players with H.264 over RTP/RTSP for cockpit HMI systems.",
-      "tags": ["ExoPlayer", "GStreamer", "RTP/RTSP"],
-      "cvLabel": "Cockpit HMI — TÜBİTAK SAGE"
+      "tags": ["ExoPlayer", "GStreamer", "RTP/RTSP"]
     },
     {
       "name": "Vestel Venus V5",
@@ -235,8 +242,7 @@
       "icon": "fa-solid fa-mobile-screen",
       "description": "BSP and AOSP development for the Vestel Venus V5 smartphone on Qualcomm SDM660.",
       "tags": ["AOSP", "Qualcomm SDM660", "BSP"],
-      "url": "https://www.youtube.com/watch?v=UYcWqLcyHn4",
-      "cvLabel": "Vestel Venus V5 — Smartphone (BSP & AOSP)"
+      "url": "https://www.youtube.com/watch?v=UYcWqLcyHn4"
     },
     {
       "name": "Vestel Venus V4",
@@ -244,8 +250,7 @@
       "icon": "fa-solid fa-mobile-screen",
       "description": "BSP and AOSP development for the Vestel Venus V4 smartphone on Qualcomm MSM8937/MSM8953.",
       "tags": ["AOSP", "Qualcomm MSM8937/8953", "BSP"],
-      "url": "https://www.youtube.com/watch?v=gnSHNhlPGDw",
-      "cvLabel": "Vestel Venus V4 — Smartphone (BSP & AOSP)"
+      "url": "https://www.youtube.com/watch?v=gnSHNhlPGDw"
     },
     {
       "name": "Vestel Venus V3",
@@ -253,40 +258,35 @@
       "icon": "fa-solid fa-mobile-screen",
       "description": "BSP and AOSP development for the Vestel Venus V3 smartphone on Qualcomm MSM8939.",
       "tags": ["AOSP", "Qualcomm MSM8939", "BSP"],
-      "url": "https://www.youtube.com/watch?v=3OGR9sbYrhc",
-      "cvLabel": "Vestel Venus V3 — Smartphone (BSP & AOSP)"
+      "url": "https://www.youtube.com/watch?v=3OGR9sbYrhc"
     },
     {
       "name": "THOR Tablet",
       "group": "Vestel Electronics",
       "icon": "fa-solid fa-tablet-screen-button",
       "description": "BSP and Android platform development for the THOR tablet on Qualcomm chipsets.",
-      "tags": ["AOSP", "Qualcomm", "BSP"],
-      "cvLabel": "THOR Tablet — (BSP & AOSP)"
+      "tags": ["AOSP", "Qualcomm", "BSP"]
     },
     {
       "name": "V Tab 7",
       "group": "Vestel Electronics",
       "icon": "fa-solid fa-tablet-screen-button",
       "description": "BSP and Android platform development for the V Tab 7 tablet on Allwinner chipsets.",
-      "tags": ["AOSP", "Allwinner", "BSP"],
-      "cvLabel": "V Tab 7 — Tablet (BSP & AOSP)"
+      "tags": ["AOSP", "Allwinner", "BSP"]
     },
     {
       "name": "V Tab 7.85",
       "group": "Vestel Electronics",
       "icon": "fa-solid fa-tablet-screen-button",
       "description": "BSP and Android platform development for the V Tab 7.85 tablet on Allwinner chipsets.",
-      "tags": ["AOSP", "Allwinner", "BSP"],
-      "cvLabel": "V Tab 7.85 — Tablet (BSP & AOSP)"
+      "tags": ["AOSP", "Allwinner", "BSP"]
     },
     {
       "name": "V Tab 10.1",
       "group": "Vestel Electronics",
       "icon": "fa-solid fa-tablet-screen-button",
       "description": "BSP and Android platform development for the V Tab 10.1 tablet on Allwinner chipsets.",
-      "tags": ["AOSP", "Allwinner", "BSP"],
-      "cvLabel": "V Tab 10.1 — Tablet (BSP & AOSP)"
+      "tags": ["AOSP", "Allwinner", "BSP"]
     }
   ]
 }

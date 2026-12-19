@@ -15,7 +15,7 @@ A minimalist dark-mode portfolio website and Typst CV for Anıl Sezgin, Senior A
 ├── cv_photo_clean.jpg         # Portrait photo for CV photo variant
 ├── validate.py                # Validation script (JSON, HTML5, Typst, security)
 ├── validate.sh                # Shell wrapper (runs validate.py via uv)
-├── serve.cmd                  # Local dev server
+├── wrangler.jsonc             # Cloudflare Workers Static Assets config
 ├── .githooks/                 # Shared git hooks
 └── README.md
 ```
@@ -41,7 +41,7 @@ After installation, make sure `~/.local/bin` is in your `PATH` (the installer us
 ## Local Development
 
 ```bash
-serve.cmd
+python3 -m http.server 8000
 ```
 Then open [http://localhost:8000](http://localhost:8000).
 
@@ -68,7 +68,7 @@ typst compile cv.typ Anil_Sezgin_CV_Photo.pdf --input photo=true
 
 ## Deployment
 
-Hosted on **Cloudflare Pages** at [anilsezgin.dev](https://anilsezgin.dev). Auto-deploys on push to `main`.
+Hosted on **Cloudflare Workers** (Static Assets via `wrangler.jsonc`) at [anilsezgin.dev](https://anilsezgin.dev). Auto-deploys on push to `main`.
 
 ## Tech Stack
 

@@ -6,9 +6,9 @@
 #let data = json("data.json")
 #let with-photo = sys.inputs.at("photo", default: "false") == "true"
 
-#set page(margin: (x: 1.2cm, top: 1.0cm, bottom: 0.4cm))
-#set text(font: "Segoe UI", size: 8.5pt, fill: rgb("#444444"))
-#set par(justify: true, leading: 0.38em)
+#set page(margin: (x: 1.2cm, top: 0.85cm, bottom: 0.4cm))
+#set text(font: ("Segoe UI", "Carlito", "Liberation Sans", "DejaVu Sans"), size: 8.2pt, fill: rgb("#444444"))
+#set par(justify: true, leading: 0.35em)
 
 // Colors
 #let accent = rgb("#1a5c2a")
@@ -16,22 +16,22 @@
 
 // Helpers
 #let section(title) = {
-  v(4pt)
-  text(10pt, weight: "bold", fill: accent, upper(title))
+  v(3pt)
+  text(9.8pt, weight: "bold", fill: accent, upper(title))
   v(-5pt)
   line(length: 100%, stroke: 1.2pt + accent)
-  v(2pt)
+  v(1.5pt)
 }
 
 #let entry(title, subtitle, date, location) = {
   grid(
     columns: (1fr, auto),
     column-gutter: 8pt,
-    row-gutter: 4pt,
-    text(weight: "bold", size: 9pt, title),
-    align(right, text(size: 8pt, fill: light-gray, date)),
-    text(fill: accent, size: 8.5pt, weight: "medium", subtitle),
-    align(right, text(size: 8pt, fill: light-gray, location)),
+    row-gutter: 3pt,
+    text(weight: "bold", size: 8.8pt, title),
+    align(right, text(size: 7.8pt, fill: light-gray, date)),
+    text(fill: accent, size: 8.2pt, weight: "medium", subtitle),
+    align(right, text(size: 7.8pt, fill: light-gray, location)),
   )
 }
 
@@ -52,7 +52,7 @@
 
 #let items(..args) = {
   list(
-    indent: 6pt, body-indent: 4pt, spacing: 3pt,
+    indent: 6pt, body-indent: 4pt, spacing: 2.3pt,
     marker: text(fill: accent, size: 7pt, "›"),
     ..args,
   )
@@ -77,16 +77,16 @@
     columns: (auto, 1fr),
     column-gutter: 14pt,
     align(horizon,
-      image("cv_photo_clean.jpg", width: 74pt, height: 74pt),
+      image("cv_photo_clean.jpg", width: 66pt, height: 66pt),
     ),
     align(horizon, header-content(true)),
   )
 } else {
   header-content(true)
 }
-#v(4pt)
+#v(3pt)
 #line(length: 100%, stroke: 0.5pt + rgb("#cccccc"))
-#v(2pt)
+#v(1.5pt)
 
 // ── LEFT + RIGHT COLUMNS ──
 #let right-col-width = 35%
@@ -150,6 +150,18 @@
       text(size: 7pt, fill: light-gray)[#group]
       v(2pt)
     }
+
+    #if "aospContributions" in data and data.aospContributions.len() > 0 [
+      #set par(justify: false)
+      #section("Merged in AOSP")
+      #for (i, c) in data.aospContributions.enumerate() {
+        if i > 0 { v(2pt) }
+        link(c.url)[#text(weight: "medium", size: 7.5pt)[#c.title]]
+        linebreak()
+        text(size: 6.8pt, fill: light-gray)[#c.repo · CL #c.cl]
+        v(1.5pt)
+      }
+    ]
   ]
 )
 
