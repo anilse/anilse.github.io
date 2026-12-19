@@ -11,7 +11,7 @@
     "linkedinHandle": "anilsezgin",
     "location": "Gothenburg, Sweden"
   },
-  "summary": "Lead software engineer with 12+ years of experience across embedded Android (AOSP 4.1–17 / AAOS), BSP, and QNX Hypervisor. Currently co-leading a 15-engineer BSP team shipping flagship Volvo Cars IVI platforms (EX90, EX60, EX30), with upstream AOSP contributions and end-to-end ownership from Linux kernel drivers to OTA/Virtual A/B and CTS/VTS.",
+  "summary": "Lead software engineer with 12+ years of experience across embedded Android (AOSP 4.1–17 / AAOS), BSP, and QNX Hypervisor. Currently co-leading a 15-engineer BSP and Integration team shipping flagship Volvo Cars IVI platforms (EX90, EX60, EX30), with upstream AOSP contributions and end-to-end ownership from Linux kernel drivers to OTA/Virtual A/B and CTS/VTS.",
   "companies": [
     { "name": "Volvo Cars", "logo": "logos/volvo.jpeg", "url": "https://www.volvocars.com", "scale": 1.25 },
     { "name": "HaleyTek AB", "logo": "logos/haleytek.jfif", "url": "https://www.haleytek.com", "bg": "#001138", "scale": 1.9 },
@@ -49,18 +49,18 @@
     {
       "role": "Lead Software Developer",
       "company": "Volvo Cars AB",
-      "department": "BSP",
+      "department": "BSP and Integration",
       "start": "Oct 2026",
       "end": "Present",
       "location": "Gothenburg, Sweden",
       "items": [
-        "Transitioned in-house to Volvo Cars AB following the integration of HaleyTek AB, continuing to co-lead the 15-engineer BSP team and own AAOS/IVI platform deliverables."
+        "Transitioned in-house to Volvo Cars AB following the integration of HaleyTek AB, continuing to co-lead the 15-engineer BSP and Integration team and own AAOS/IVI platform deliverables."
       ]
     },
     {
       "role": "Lead Software Developer",
       "company": "HaleyTek AB",
-      "department": "BSP",
+      "department": "BSP and Integration",
       "start": "May 2023",
       "end": "Sep 2026",
       "location": "Gothenburg, Sweden",
@@ -69,7 +69,7 @@
         { "title": "Senior Software Developer", "period": "May 2023 — Oct 2024" }
       ],
       "items": [
-        "Co-led a 15-engineer BSP team delivering board bring-up of Volvo Cars IVI platforms (EX90, EX60, EX30) on Qualcomm SA8155 and SA8255 SoCs.",
+        "Co-led a 15-engineer BSP and Integration team delivering board bring-up of Volvo Cars IVI platforms (EX90, EX60, EX30) on Qualcomm SA8155 and SA8255 SoCs.",
         "Led and evolved the Python automation framework (with unit/integration tests) for Qualcomm baseline integrations and Google AOSP/AAOS uplifts, reducing integration effort by ~75% (12 → 3 engineer-weeks).",
         "Optimized boot performance across QNX Hypervisor and Android VM.",
         "Drove cross-layer platform debugging across QNX Hypervisor and Android VM, resolving critical CTS/VTS compliance blockers.",
