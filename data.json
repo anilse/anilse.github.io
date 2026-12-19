@@ -120,7 +120,7 @@
       ],
       "items": [
         "Led Android OS customization architecture and board bring-up across Qualcomm-based smartphone and tablet product lines.",
-        "Reduced average device sleep current by ~80% (from 7–8 mA to 1.5 mA), cut Android OS boot time by ~50%, and optimized battery charging.",
+        "Reduced average device sleep current by ~80% (from 7–8 mA to 1.5 mA), cut Android OS boot time by ~50%, and enabled battery charging.",
         "Developed Linux kernel device drivers and peripheral bring-ups for MIPI-DSI displays, audio, touchscreens, EMR pens, and I2C/SPI sensors.",
         "Architected system services for factory manufacturing and OTA updates, and drove Qualcomm baseline integrations.",
         "Owned platform defect resolution, CTS/VTS compliance, and Google Mobile Services (GMS) / Widevine DRM certifications."
