@@ -2,13 +2,18 @@
 // Data loaded from data.json — single source of truth
 // Compiled with: typst compile cv.typ Anil_Sezgin_CV.pdf
 //           or:  typst compile cv.typ Anil_Sezgin_CV_Photo.pdf --input photo=true
+//           or:  typst compile cv.typ Anil_Sezgin_CV_US.pdf --input us=true
 
 #let data = json("data.json")
 #let with-photo = sys.inputs.at("photo", default: "false") == "true"
+#let is-us = sys.inputs.at("us", default: "false") == "true"
 
-#set page(margin: (x: 1.2cm, top: 0.9cm, bottom: 0.55cm))
-#set text(font: ("Segoe UI", "Carlito", "Liberation Sans", "DejaVu Sans"), size: 8.2pt, fill: rgb("#444444"))
-#set par(justify: false, leading: 0.45em)
+#set page(
+  paper: if is-us { "us-letter" } else { "a4" },
+  margin: if is-us { (x: 1.05cm, top: 0.72cm, bottom: 0.5cm) } else { (x: 1.2cm, top: 0.85cm, bottom: 0.65cm) },
+)
+#set text(font: ("Segoe UI", "Carlito", "Liberation Sans", "DejaVu Sans"), size: if is-us { 8.0pt } else { 8.2pt }, fill: rgb("#444444"))
+#set par(justify: false, leading: if is-us { 0.4em } else { 0.45em })
 
 // Colors
 #let accent = rgb("#1b365d")
@@ -54,32 +59,35 @@
 }
 
 #let divider() = {
-  v(2pt)
+  v(if is-us { 1.2pt } else { 2pt })
   line(length: 100%, stroke: 0.4pt + rgb("#dddddd"))
-  v(2pt)
+  v(if is-us { 1.2pt } else { 2pt })
 }
 
 #let items(..args) = {
-  set text(size: 7.7pt, fill: rgb("#3a3a3a"))
-  set par(justify: false, leading: 0.48em)
-  v(2pt)
+  set text(size: if is-us { 7.5pt } else { 7.7pt }, fill: rgb("#3a3a3a"))
+  set par(justify: false, leading: if is-us { 0.42em } else { 0.48em })
+  v(if is-us { 1.5pt } else { 2pt })
   list(
-    indent: 6pt, body-indent: 4.5pt, spacing: 3.2pt,
+    indent: 6pt, body-indent: 4.5pt, spacing: if is-us { 2.3pt } else { 3.2pt },
     marker: text(fill: accent, size: 7pt, "›"),
     ..args,
   )
 }
 
 // ── HEADER ──
+#let display-name = if is-us { "ANIL SEZGIN" } else { data.nameUpper }
+#let display-location = if is-us { data.contact.location + " · Open to Relocation" } else { data.contact.location }
+
 #let header-content(centered) = {
   let al = if centered { center } else { left }
   align(al)[
-    #text(22pt, weight: "bold", fill: rgb("#1a1a1a"))[#data.nameUpper]
+    #text(22pt, weight: "bold", fill: rgb("#1a1a1a"))[#display-name]
     #v(-5pt)
     #text(10pt, fill: accent, weight: "medium")[#data.title]
     #v(1pt)
-    #text(8pt, fill: light-gray)[
-      #link("mailto:" + data.contact.email)[#data.contact.email] #if data.contact.phone != "" { [#h(4pt)·#h(4pt) #data.contact.phone] } #h(4pt)·#h(4pt) #link(data.siteUrl)[anilsezgin.dev] #h(4pt)·#h(4pt) #link(data.contact.linkedin)[linkedin.com/in/#data.contact.linkedinHandle] #h(4pt)·#h(4pt) #data.contact.location
+    #text(7.8pt, fill: light-gray)[
+      #link("mailto:" + data.contact.email)[#data.contact.email] #if data.contact.phone != "" { [#h(3.5pt)·#h(3.5pt) #data.contact.phone] } #h(3.5pt)·#h(3.5pt) #link(data.siteUrl)[anilsezgin.dev] #h(3.5pt)·#h(3.5pt) #link(data.contact.linkedin)[linkedin.com/in/#data.contact.linkedinHandle] #if "github" in data.contact and data.contact.github != "" { [#h(3.5pt)·#h(3.5pt) #link(data.contact.github)[github.com/#data.contact.githubHandle]] } #h(3.5pt)·#h(3.5pt) #display-location
     ]
   ]
 }
@@ -131,36 +139,6 @@
     v(2pt)
   }
 
-  #section("Areas of Expertise")
-  #tags(data.skills.expertise)
-
-  #section("Programming")
-  #tags(data.skills.programming)
-
-  #section("Tools & Platforms")
-  #tags(data.skills.tools)
-
-  #section("Languages")
-  #tags(data.skills.languages.map(lang => lang.name + " — " + lang.level))
-
-  #section("Honors")
-  #for honor in data.honors {
-    entry(honor.title, honor.subtitle, honor.year, "")
-    v(2pt)
-  }
-
-  #section("Projects")
-  #let groups = data.projectGroups
-  #for (i, group) in groups.enumerate() {
-    if i > 0 { v(2pt) }
-    let items = data.projects.filter(p => p.group == group)
-    let names = items.map(p => p.name).join(" / ")
-    text(weight: "bold", size: 7.8pt)[#names]
-    linebreak()
-    text(size: 7pt, fill: light-gray)[#group]
-    v(2pt)
-  }
-
   #if "aospContributions" in data and data.aospContributions.len() > 0 [
     #section("Merged in AOSP")
     #for (i, c) in data.aospContributions.enumerate() {
@@ -171,6 +149,38 @@
       v(1.5pt)
     }
   ]
+
+  #section("Areas of Expertise")
+  #tags(data.skills.expertise)
+
+  #section("Programming")
+  #tags(data.skills.programming)
+
+  #section("Tools & Platforms")
+  #tags(data.skills.tools)
+
+  #if not is-us [
+    #section("Languages")
+    #tags(data.skills.languages.map(lang => lang.name + " — " + lang.level))
+  ]
+
+  #section("Shipped Products")
+  #let groups = data.projectGroups
+  #for (i, group) in groups.enumerate() {
+    if i > 0 { v(2pt) }
+    let items = data.projects.filter(p => p.group == group)
+    let names = items.map(p => p.name.replace(" Infotainment", "")).join(" / ")
+    text(weight: "bold", size: 7.8pt)[#names]
+    linebreak()
+    text(size: 7pt, fill: light-gray)[#group]
+    v(2pt)
+  }
+
+  #section("Honors")
+  #for honor in data.honors {
+    entry(honor.title, honor.subtitle, honor.year, "")
+    v(2pt)
+  }
 ]
 
 #grid(

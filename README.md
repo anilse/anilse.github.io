@@ -1,6 +1,6 @@
 # Anıl Sezgin — Personal Portfolio & CV
 
-A minimalist dark-mode portfolio website and Typst CV for Anıl Sezgin, Lead AOSP/AAOS & BSP Developer.
+A minimalist dark-mode portfolio website and Typst CV for Anıl Sezgin, Lead AOSP/AAOS & BSP Engineer.
 
 ## Architecture
 
@@ -66,6 +66,7 @@ Compile:
 ```bash
 typst compile cv.typ Anil_Sezgin_CV.pdf
 typst compile cv.typ Anil_Sezgin_CV_Photo.pdf --input photo=true
+typst compile cv.typ Anil_Sezgin_CV_US.pdf --input us=true   # US Letter, open to relocation (gitignored)
 ```
 
 ## Deployment

@@ -1,19 +1,17 @@
 {
-  "pageTitle": "Anıl Sezgin — Lead AOSP/AAOS & BSP Developer",
+  "pageTitle": "Anıl Sezgin — Lead AOSP/AAOS & BSP Engineer",
   "siteUrl": "https://anilsezgin.dev",
   "name": "Anıl Sezgin",
   "nameUpper": "ANIL SEZGİN",
-  "title": "Lead AOSP/AAOS & BSP Developer",
+  "title": "Lead AOSP/AAOS & BSP Engineer",
   "contact": {
     "email": "anil.sezgin@outlook.com",
     "phone": "",
     "linkedin": "https://www.linkedin.com/in/anilsezgin/",
     "linkedinHandle": "anilsezgin",
-    "github": "https://github.com/anilse",
-    "githubHandle": "anilse",
     "location": "Gothenburg, Sweden"
   },
-  "summary": "Lead software engineer with over a decade of experience in consumer electronics, defense, and automotive. Expert in Embedded Android (AOSP/AAOS), Board Support Package (BSP) development, and QNX. Proven track record in leading platform-level software development across smartphones, tablets, defense systems, and next-generation automotive infotainment platforms.",
+  "summary": "Lead software engineer with 12+ years of experience across embedded Android (AOSP 4.1–17 / AAOS), BSP, and QNX Hypervisor. Currently co-leading a 15-engineer BSP team shipping flagship Volvo Cars IVI platforms (EX90, EX60, EX30), with upstream AOSP contributions and end-to-end ownership from Linux kernel drivers to OTA/Virtual A/B and CTS/VTS.",
   "companies": [
     { "name": "Volvo Cars", "logo": "logos/volvo.jpeg", "url": "https://www.volvocars.com", "scale": 1.25 },
     { "name": "HaleyTek AB", "logo": "logos/haleytek.jfif", "url": "https://www.haleytek.com", "bg": "#001138", "scale": 1.9 },
@@ -56,7 +54,7 @@
       "end": "Present",
       "location": "Gothenburg, Sweden",
       "items": [
-        "Transitioned to Volvo Cars AB following Volvo Cars' in-house integration of HaleyTek AB, continuing all BSP and AAOS/IVI platform responsibilities."
+        "Transitioned in-house to Volvo Cars AB following the integration of HaleyTek AB, continuing to co-lead the 15-engineer BSP team and own AAOS/IVI platform deliverables."
       ]
     },
     {
@@ -71,16 +69,13 @@
         { "title": "Senior Software Developer", "period": "May 2023 — Oct 2024" }
       ],
       "items": [
-        "Board bring-up of Volvo Cars IVI systems on Qualcomm SA8155 and SA8255 SoCs.",
-        "Integration of Qualcomm baselines and AOSP/AAOS uplifts from Google manifests.",
-        "Python automation framework for baseline integrations and AOSP uplifts, with unit/integration tests.",
-        "Boot time optimizations on QNX Hypervisor and Android VM.",
-        "Debugging platform-level issues across QNX Hypervisor and Android VM.",
-        "Addressing CTS/VTS failures on the platform.",
-        "Secureboot enablement and automation framework development.",
-        "UFS reprovisioning, partition layout optimization, and QDL tooling for CI/CD.",
-        "Virtual A/B and dynamic partitions adaptation for software download processes.",
-        "Incremental OTA implementation for software download processes."
+        "Co-led a 15-engineer BSP team delivering board bring-up of Volvo Cars IVI platforms (EX90, EX60, EX30) on Qualcomm SA8155 and SA8255 SoCs.",
+        "Led and evolved the Python automation framework (with unit/integration tests) for Qualcomm baseline integrations and Google AOSP/AAOS uplifts, reducing integration effort by ~75% (12 → 3 engineer-weeks).",
+        "Reduced QNX Hypervisor and Android VM boot times by ~50% through startup profiling and critical-path optimization.",
+        "Drove cross-layer platform debugging across QNX Hypervisor and Android VM, resolving critical CTS/VTS compliance blockers.",
+        "Enabled Secureboot and built its automation framework to harden production IVI software releases.",
+        "Engineered UFS reprovisioning, partition layout optimization, and QDL tooling for automated CI/CD pipelines.",
+        "Implemented delta (incremental) OTA, significantly reducing update payload sizes and bandwidth usage; adapted Virtual A/B and dynamic partitions for automotive SWDL."
       ]
     },
     {
@@ -91,12 +86,10 @@
       "end": "Apr 2023",
       "location": "Kraków, Poland",
       "items": [
-        "Development and maintenance of SWDL applications wrapping Android's Update Engine.",
-        "Flashing tool implementation and maintenance wrapping fastboot and QDL.",
-        "Introducing Dynamic partitions and Virtual A/B to customer-specific software download processes.",
-        "Test implementations for software download processes with Pytest and Behave.",
-        "Automation tool for per-build SWDL package creation wrapping Google's otatools.",
-        "Debugging platform-level issues on both QNX and Android Virtual Machine."
+        "Built automotive SWDL services on Android's Update Engine and automated flashing tools over fastboot and QDL.",
+        "Introduced dynamic partitions and Virtual A/B to customer-specific SWDL processes.",
+        "Automated per-build SWDL package generation using Google's otatools with Pytest/Behave validation suites.",
+        "Diagnosed and resolved platform-level defects across QNX and Android Virtual Machine."
       ]
     },
     {
@@ -107,9 +100,9 @@
       "end": "Sep 2021",
       "location": "Ankara, Türkiye",
       "items": [
-        "Extension and development of ExoPlayer library for real-time video streaming for cockpit HMI.",
-        "Development of video player applications using GStreamer SDK, H.264 over RTP/RTSP for cameras running on Yocto.",
-        "C++ driver developments on CPU cores of Xilinx Zynq 7000 for custom IPs on FPGA for image processing algorithms."
+        "Extended ExoPlayer for low-latency, real-time video streaming on defense cockpit HMI displays.",
+        "Built GStreamer SDK video player applications streaming H.264 over RTP/RTSP from Yocto-based cameras.",
+        "Developed C++ CPU drivers on Xilinx Zynq 7000 interfacing with custom FPGA image-processing IPs."
       ]
     },
     {
@@ -126,17 +119,11 @@
         { "title": "Software Design Engineer", "period": "Dec 2013" }
       ],
       "items": [
-        "Led architectural decisions for Android OS customization on Qualcomm-based mobile devices.",
-        "Design, development and integration of system services for manufacturing and OTA updates.",
-        "Android OS bring-up on custom boards based on Qualcomm chipsets.",
-        "Peripheral bring-ups of display (MIPI-DSI), audio, sensors (I2C, SPI) on Android Kernel.",
-        "Device driver development for touch-screens, EMR sheets/pens and sensors.",
-        "BSP-level development and integration for tablet and smartphone product lines.",
-        "Integration of Qualcomm baselines.",
-        "Average sleep current and charging optimizations for battery.",
-        "Boot time optimizations of Android OS.",
-        "Addressing platform-level issues along with CTS/VTS compliance.",
-        "GMS and Widevine DRM integrations."
+        "Led Android OS customization architecture and board bring-up across Qualcomm-based smartphone and tablet product lines.",
+        "Reduced average device sleep current by ~80% (from 7–8 mA to 1.5 mA) and optimized battery charging and OS boot times.",
+        "Developed Linux kernel device drivers and peripheral bring-ups for MIPI-DSI displays, audio, touchscreens, EMR pens, and I2C/SPI sensors.",
+        "Architected system services for factory manufacturing and OTA updates, and drove Qualcomm baseline integrations.",
+        "Owned platform defect resolution, CTS/VTS compliance, and Google Mobile Services (GMS) / Widevine DRM certifications."
       ]
     }
   ],
@@ -173,10 +160,10 @@
       "Qualcomm SoCs"
     ],
     "programming": [
-      "C++ 98/11/14/17", "C", "Python 3.x", "Java", "Shell", "Makefile", "CMake"
+      "C++ (11/14/17)", "C", "Python 3.x", "Java", "Shell", "Makefile", "CMake"
     ],
     "tools": [
-      "Android Studio", "Git", "Gerrit", "Claude", "GDB", "ADB", "Repo Tool", "VS Code"
+      "Android Soong", "Update Engine", "Fastboot / QDL", "Git", "Gerrit", "GDB", "ADB", "Repo Tool", "Pytest"
     ],
     "languages": [
       { "name": "Turkish", "level": "Native", "percent": 100 },

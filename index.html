@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anıl Sezgin — Lead AOSP/AAOS &amp; BSP Developer</title>
-    <meta name="description" content="Lead software engineer with over a decade of experience in consumer electronics, defense, and automotive. Expert in Embedded Android (AOSP/AAOS), Board Support Package (BSP) development, and QNX.">
+    <title>Anıl Sezgin — Lead AOSP/AAOS &amp; BSP Engineer</title>
+    <meta name="description" content="Lead software engineer with 12+ years of experience across embedded Android (AOSP 4.1–17 / AAOS), Board Support Packages (BSP), and QNX Hypervisor.">
     <meta name="keywords" content="Anıl Sezgin, Anil Sezgin, Embedded Android (AOSP), Android Automotive (AAOS), BSP Development, Linux Device Drivers, QNX Hypervisor, OTA / SWDL, Boot Optimization, CTS/VTS Compliance, Secureboot, Qualcomm SoCs">
     <meta name="author" content="Anıl Sezgin">
 
@@ -12,8 +12,8 @@
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%2338bdf8' stroke-width='3'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='system-ui,sans-serif' font-size='28' font-weight='700' fill='%2338bdf8'%3EAS%3C/text%3E%3C/svg%3E">
 
     <!-- Open Graph (LinkedIn, Slack, Teams) -->
-    <meta property="og:title" content="Anıl Sezgin — Lead AOSP/AAOS &amp; BSP Developer">
-    <meta property="og:description" content="Lead software engineer with over a decade of experience in consumer electronics, defense, and automotive. Expert in Embedded Android (AOSP/AAOS), Board Support Package (BSP) development, and QNX.">
+    <meta property="og:title" content="Anıl Sezgin — Lead AOSP/AAOS &amp; BSP Engineer">
+    <meta property="og:description" content="Lead software engineer with 12+ years of experience across embedded Android (AOSP 4.1–17 / AAOS), Board Support Packages (BSP), and QNX Hypervisor.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://anilsezgin.dev">
     <meta property="og:image" content="https://anilsezgin.dev/og-image.png">
@@ -22,8 +22,8 @@
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Anıl Sezgin — Lead AOSP/AAOS &amp; BSP Developer">
-    <meta name="twitter:description" content="Lead software engineer with over a decade of experience in consumer electronics, defense, and automotive. Expert in Embedded Android (AOSP/AAOS), Board Support Package (BSP) development, and QNX.">
+    <meta name="twitter:title" content="Anıl Sezgin — Lead AOSP/AAOS &amp; BSP Engineer">
+    <meta name="twitter:description" content="Lead software engineer with 12+ years of experience across embedded Android (AOSP 4.1–17 / AAOS), Board Support Packages (BSP), and QNX Hypervisor.">
     <meta name="twitter:image" content="https://anilsezgin.dev/og-image.png">
 
     <link rel="canonical" href="https://anilsezgin.dev">
@@ -41,13 +41,9 @@
             <div class="container header-inner">
                 <div class="brand">
                     <h1 id="header-name" class="brand-name">Anıl Sezgin</h1>
-                    <p id="header-title" class="brand-title mono">Lead AOSP/AAOS &amp; BSP Developer</p>
+                    <p id="header-title" class="brand-title mono">Lead AOSP/AAOS &amp; BSP Engineer</p>
                 </div>
                 <div class="header-actions">
-                    <a id="header-github" href="https://github.com/anilse" target="_blank" rel="noopener noreferrer"
-                       class="icon-link" title="GitHub" aria-label="GitHub profile">
-                        <i class="fa-brands fa-github" aria-hidden="true"></i>
-                    </a>
                     <a id="header-linkedin" href="https://www.linkedin.com/in/anilsezgin/" target="_blank" rel="noopener noreferrer"
                        class="icon-link" title="LinkedIn" aria-label="LinkedIn profile">
                         <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
@@ -195,13 +191,6 @@
             document.getElementById('header-name').textContent = d.name;
             document.getElementById('header-title').textContent = d.title;
             document.getElementById('header-linkedin').href = d.contact.linkedin;
-
-            const ghLink = document.getElementById('header-github');
-            if (d.contact.github) {
-                ghLink.href = d.contact.github;
-            } else {
-                ghLink.style.display = 'none';
-            }
 
             // Keep SEO meta tags synced with data.json
             const set = (sel, attr, val) => { const el = document.querySelector(sel); if (el) el.setAttribute(attr, val); };
