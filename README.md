@@ -9,6 +9,8 @@ A minimalist dark-mode portfolio website and Typst CV for Anıl Sezgin, Lead AOS
 ```
 ├── data.json                  # All CV data (single source of truth)
 ├── index.html                 # Portfolio website (reads data.json)
+├── styles.css                 # Static stylesheet (zero runtime CSS compiler)
+├── og-image.png               # Social preview card (1200x630)
 ├── cv.typ                     # Typst CV source (reads data.json)
 ├── Anil_Sezgin_CV.pdf         # Compiled CV (no photo)
 ├── Anil_Sezgin_CV_Photo.pdf   # Compiled CV (with photo)
@@ -72,7 +74,7 @@ Hosted on **Cloudflare Workers** (Static Assets via `wrangler.jsonc`) at [anilse
 
 ## Tech Stack
 
-- **HTML5 + Tailwind CSS + Vanilla JS** — Portfolio website
+- **HTML5 + Static CSS + Vanilla JS** — Portfolio website (zero build step, zero FOUC)
 - **Typst** — CV typesetting
 - **uv** — Python script runner for validation
 - **data.json** — Shared data between website and CV

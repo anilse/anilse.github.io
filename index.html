@@ -1,14 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <!-- Google Analytics -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-8XJCFWYWR6"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag(){dataLayer.push(arguments);}
-        gtag('js', new Date());
-        gtag('config', 'G-8XJCFWYWR6');
-    </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Anıl Sezgin — Lead AOSP/AAOS &amp; BSP Developer</title>
@@ -16,151 +8,150 @@
     <meta name="keywords" content="Anıl Sezgin, Anil Sezgin, Embedded Android (AOSP), Android Automotive (AAOS), BSP Development, Linux Device Drivers, QNX Hypervisor, OTA / SWDL, Boot Optimization, CTS/VTS Compliance, Secureboot, Qualcomm SoCs">
     <meta name="author" content="Anıl Sezgin">
 
-    <!-- Open Graph (LinkedIn, Facebook) -->
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%2338bdf8' stroke-width='3'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='system-ui,sans-serif' font-size='28' font-weight='700' fill='%2338bdf8'%3EAS%3C/text%3E%3C/svg%3E">
+
+    <!-- Open Graph (LinkedIn, Slack, Teams) -->
     <meta property="og:title" content="Anıl Sezgin — Lead AOSP/AAOS &amp; BSP Developer">
     <meta property="og:description" content="Lead software engineer with over a decade of experience in consumer electronics, defense, and automotive. Expert in Embedded Android (AOSP/AAOS), Board Support Package (BSP) development, and QNX.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://anilsezgin.dev">
+    <meta property="og:image" content="https://anilsezgin.dev/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
 
     <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary">
+    <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Anıl Sezgin — Lead AOSP/AAOS &amp; BSP Developer">
     <meta name="twitter:description" content="Lead software engineer with over a decade of experience in consumer electronics, defense, and automotive. Expert in Embedded Android (AOSP/AAOS), Board Support Package (BSP) development, and QNX.">
+    <meta name="twitter:image" content="https://anilsezgin.dev/og-image.png">
 
     <link rel="canonical" href="https://anilsezgin.dev">
-    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: 'Inter', sans-serif; background: #0f172a; color: #e2e8f0; }
-        .mono { font-family: 'JetBrains Mono', monospace; }
-
-        /* Tab content transitions */
-        .tab-content { display: none; opacity: 0; transform: translateY(12px); transition: opacity 0.4s ease, transform 0.4s ease; }
-        .tab-content.active { display: block; opacity: 1; transform: translateY(0); }
-
-        /* Fade-in animation for cards */
-        .fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.5s ease, transform 0.5s ease; }
-        .fade-in.visible { opacity: 1; transform: translateY(0); }
-
-        /* Active tab indicator */
-        .tab-btn { position: relative; transition: color 0.3s ease; }
-        .tab-btn::after { content: ''; position: absolute; bottom: -2px; left: 0; width: 0; height: 2px; background: #38bdf8; transition: width 0.3s ease; }
-        .tab-btn.active { color: #38bdf8; }
-        .tab-btn.active::after { width: 100%; }
-        .tab-btn:hover { color: #38bdf8; }
-
-        /* Timeline line */
-        .timeline-item { position: relative; padding-left: 2rem; }
-        .timeline-item::before { content: ''; position: absolute; left: 0; top: 0.5rem; width: 10px; height: 10px; border-radius: 50%; background: #38bdf8; }
-        .timeline-item::after { content: ''; position: absolute; left: 4px; top: 1.5rem; width: 2px; height: calc(100% - 0.5rem); background: #1e293b; }
-        .timeline-item:last-child::after { display: none; }
-
-        /* Tag hover */
-        .skill-tag { transition: all 0.2s ease; }
-        .skill-tag:hover { background: #38bdf8; color: #0f172a; transform: translateY(-2px); }
-
-        /* Scrollbar */
-        ::-webkit-scrollbar { width: 6px; }
-        ::-webkit-scrollbar-track { background: #1e293b; }
-        ::-webkit-scrollbar-thumb { background: #334155; border-radius: 3px; }
-        ::-webkit-scrollbar-thumb:hover { background: #475569; }
-    </style>
+    <link rel="stylesheet" href="styles.css">
 </head>
-<body class="min-h-screen">
+<body>
 
-    <!-- Header -->
-    <header id="site-header" class="border-b border-slate-800 bg-slate-900/80 backdrop-blur-sm sticky top-0 z-50">
-        <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
-            <div>
-                <h1 id="header-name" class="text-xl font-bold text-white tracking-tight"></h1>
-                <p id="header-title" class="text-sm text-slate-400 mono"></p>
+    <!-- Unified Sticky Chrome (Header + Nav — zero mobile overlap) -->
+    <div class="site-chrome">
+        <header id="site-header" class="site-header">
+            <div class="container header-inner">
+                <div class="brand">
+                    <h1 id="header-name" class="brand-name">Anıl Sezgin</h1>
+                    <p id="header-title" class="brand-title mono">Lead AOSP/AAOS &amp; BSP Developer</p>
+                </div>
+                <div class="header-actions">
+                    <a id="header-github" href="https://github.com/anilse" target="_blank" rel="noopener noreferrer"
+                       class="icon-link" title="GitHub" aria-label="GitHub profile">
+                        <i class="fa-brands fa-github" aria-hidden="true"></i>
+                    </a>
+                    <a id="header-linkedin" href="https://www.linkedin.com/in/anilsezgin/" target="_blank" rel="noopener noreferrer"
+                       class="icon-link" title="LinkedIn" aria-label="LinkedIn profile">
+                        <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                    </a>
+                    <a href="./Anil_Sezgin_CV.pdf" target="_blank" rel="noopener noreferrer"
+                       class="btn btn-primary" aria-label="Open CV PDF in new tab">
+                        <i class="fa-regular fa-file-pdf" aria-hidden="true"></i>
+                        <span class="label-full">View CV</span>
+                        <span class="label-short">CV</span>
+                    </a>
+                </div>
             </div>
-            <div class="flex items-center gap-4">
-                <a id="header-linkedin" href="#" target="_blank" rel="noopener noreferrer"
-                   class="text-slate-400 hover:text-sky-400 transition-colors" title="LinkedIn">
-                    <i class="fa-brands fa-linkedin text-xl"></i>
-                </a>
-                <a href="./Anil_Sezgin_CV.pdf" target="_blank" download
-                   class="inline-flex items-center gap-2 px-4 py-2 bg-sky-500 hover:bg-sky-400 text-slate-900 font-semibold text-sm rounded-lg transition-colors">
-                    <i class="fa-solid fa-download text-xs"></i>
-                    Download CV
-                </a>
-            </div>
-        </div>
-    </header>
+        </header>
 
-    <!-- Navigation Tabs -->
-    <nav class="border-b border-slate-800 bg-slate-900/50 backdrop-blur-sm sticky top-[73px] z-40">
-        <div class="max-w-6xl mx-auto px-6 flex gap-6 overflow-x-auto">
-            <button class="tab-btn active py-3 text-sm font-medium text-slate-400 whitespace-nowrap" data-tab="home">Home</button>
-            <button class="tab-btn py-3 text-sm font-medium text-slate-400 whitespace-nowrap" data-tab="experience">Work Experience</button>
-            <button class="tab-btn py-3 text-sm font-medium text-slate-400 whitespace-nowrap" data-tab="skills">Skills</button>
-            <button class="tab-btn py-3 text-sm font-medium text-slate-400 whitespace-nowrap" data-tab="education">Education</button>
-            <button class="tab-btn py-3 text-sm font-medium text-slate-400 whitespace-nowrap" data-tab="projects">Projects</button>
-            <button class="tab-btn py-3 text-sm font-medium text-slate-400 whitespace-nowrap" data-tab="contact">Contact</button>
-        </div>
-    </nav>
+        <nav class="site-nav" aria-label="Portfolio sections">
+            <div class="container nav-tabs" role="tablist">
+                <button id="tab-home" class="tab-btn active" role="tab" aria-selected="true" aria-controls="home" data-tab="home">Home</button>
+                <button id="tab-experience" class="tab-btn" role="tab" aria-selected="false" aria-controls="experience" data-tab="experience">Experience</button>
+                <button id="tab-skills" class="tab-btn" role="tab" aria-selected="false" aria-controls="skills" data-tab="skills">Skills</button>
+                <button id="tab-education" class="tab-btn" role="tab" aria-selected="false" aria-controls="education" data-tab="education">Education</button>
+                <button id="tab-projects" class="tab-btn" role="tab" aria-selected="false" aria-controls="projects" data-tab="projects">Projects</button>
+                <button id="tab-contact" class="tab-btn" role="tab" aria-selected="false" aria-controls="contact" data-tab="contact">Contact</button>
+            </div>
+        </nav>
+    </div>
 
     <!-- Main Content -->
-    <main class="max-w-6xl mx-auto px-6 py-10">
+    <main id="site-main" class="container site-main">
 
         <!-- HOME -->
-        <section id="home" class="tab-content active">
-            <div class="max-w-3xl">
-                <p class="mono text-sky-400 text-sm mb-2">Hello, I'm</p>
-                <h2 id="home-name" class="text-4xl md:text-5xl font-bold text-white mb-4"></h2>
-                <p id="home-summary" class="text-lg text-slate-300 mb-6 leading-relaxed"></p>
-                <p id="home-current" class="text-slate-400 leading-relaxed mb-8"></p>
-                <div id="home-tags" class="flex flex-wrap gap-3 mb-10"></div>
-                <div id="home-about" class="space-y-6"></div>
-                <div id="home-companies" class="mt-10"></div>
+        <section id="home" class="tab-content active" role="tabpanel" aria-labelledby="tab-home">
+            <div class="hero">
+                <div class="hero-copy">
+                    <p class="hero-eyebrow mono">Hello, I'm</p>
+                    <h2 id="home-name" class="hero-name"></h2>
+                    <p id="home-summary" class="hero-summary"></p>
+                    <p id="home-current" class="hero-current"></p>
+                    <div id="home-tags" class="hero-tags"></div>
+                    <div class="hero-ctas">
+                        <button type="button" class="btn btn-primary" data-jump-tab="experience">
+                            Experience <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                        </button>
+                        <button type="button" class="btn btn-secondary" data-jump-tab="projects">
+                            Projects &amp; AOSP
+                        </button>
+                        <button type="button" class="btn btn-secondary" data-jump-tab="contact">
+                            Get in Touch
+                        </button>
+                    </div>
+                </div>
+                <div class="hero-portrait-wrap">
+                    <img src="cv_photo_clean.jpg" alt="Portrait of Anıl Sezgin" class="hero-portrait" width="168" height="168">
+                </div>
             </div>
+
+            <div id="home-about" class="about-grid"></div>
+            <div id="home-aosp" class="home-aosp"></div>
+            <div id="home-companies" class="companies-section"></div>
         </section>
 
-        <!-- WORK EXPERIENCE -->
-        <section id="experience" class="tab-content">
-            <h2 class="text-2xl font-bold text-white mb-8">Work Experience</h2>
-            <div id="experience-list" class="space-y-8"></div>
+        <!-- EXPERIENCE -->
+        <section id="experience" class="tab-content" role="tabpanel" aria-labelledby="tab-experience">
+            <h2 class="section-heading">Work Experience</h2>
+            <div id="experience-list" class="stack-lg"></div>
         </section>
 
         <!-- SKILLS -->
-        <section id="skills" class="tab-content">
-            <h2 class="text-2xl font-bold text-white mb-8">Skills & Expertise</h2>
-            <div id="skills-grid" class="grid md:grid-cols-2 gap-8"></div>
+        <section id="skills" class="tab-content" role="tabpanel" aria-labelledby="tab-skills">
+            <h2 class="section-heading">Skills &amp; Expertise</h2>
+            <div id="skills-grid" class="skills-grid"></div>
         </section>
 
         <!-- EDUCATION -->
-        <section id="education" class="tab-content">
-            <h2 class="text-2xl font-bold text-white mb-8">Education</h2>
-            <div id="education-list" class="space-y-6"></div>
+        <section id="education" class="tab-content" role="tabpanel" aria-labelledby="tab-education">
+            <h2 class="section-heading">Education</h2>
+            <div id="education-list" class="stack-md"></div>
         </section>
 
         <!-- PROJECTS -->
-        <section id="projects" class="tab-content">
-            <h2 class="text-2xl font-bold text-white mb-8">Projects</h2>
+        <section id="projects" class="tab-content" role="tabpanel" aria-labelledby="tab-projects">
+            <h2 class="section-heading">Projects</h2>
             <div id="projects-grid"></div>
-            <div id="projects-aosp" class="mt-10"></div>
+            <div id="projects-aosp"></div>
         </section>
 
         <!-- CONTACT -->
-        <section id="contact" class="tab-content">
-            <h2 class="text-2xl font-bold text-white mb-8">Get in Touch</h2>
-            <div id="contact-content" class="max-w-lg"></div>
+        <section id="contact" class="tab-content" role="tabpanel" aria-labelledby="tab-contact">
+            <h2 class="section-heading">Get in Touch</h2>
+            <div id="contact-content"></div>
         </section>
 
     </main>
 
     <!-- Footer -->
-    <footer class="border-t border-slate-800 mt-16">
-        <div class="max-w-6xl mx-auto px-6 py-6 text-center">
-            <p id="footer-text" class="text-sm text-slate-500"></p>
+    <footer class="site-footer">
+        <div class="container">
+            <p id="footer-text"></p>
         </div>
     </footer>
 
     <script>
         // ── Single source of truth: data.json ──
+        const VALID_TABS = ['home', 'experience', 'skills', 'education', 'projects', 'contact'];
+
         function boot(data) {
             renderHeader(data);
             renderHome(data);
@@ -171,10 +162,29 @@
             renderContact(data);
             renderFooter(data);
             initTabs();
-            triggerFadeIn(document.getElementById('home'));
+            initJumpButtons();
+            initVideoFacades();
         }
 
-        fetch('data.json').then(r => r.json()).then(boot);
+        function renderLoadError() {
+            document.getElementById('site-main').innerHTML = `
+                <div class="card error-fallback">
+                    <h2 class="entry-role">Unable to load portfolio data</h2>
+                    <p>Please refresh the page, or view my CV and LinkedIn profile directly below.</p>
+                    <div class="hero-ctas" style="justify-content:center;">
+                        <a href="./Anil_Sezgin_CV.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-primary">View CV (PDF)</a>
+                        <a href="https://www.linkedin.com/in/anilsezgin/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
+                    </div>
+                </div>`;
+        }
+
+        fetch('data.json')
+            .then(r => {
+                if (!r.ok) throw new Error(`HTTP ${r.status}`);
+                return r.json();
+            })
+            .then(boot)
+            .catch(renderLoadError);
 
         function renderHeader(d) {
             const title = d.pageTitle || `${d.name} — ${d.title}`;
@@ -186,7 +196,14 @@
             document.getElementById('header-title').textContent = d.title;
             document.getElementById('header-linkedin').href = d.contact.linkedin;
 
-            // SEO meta tags
+            const ghLink = document.getElementById('header-github');
+            if (d.contact.github) {
+                ghLink.href = d.contact.github;
+            } else {
+                ghLink.style.display = 'none';
+            }
+
+            // Keep SEO meta tags synced with data.json
             const set = (sel, attr, val) => { const el = document.querySelector(sel); if (el) el.setAttribute(attr, val); };
             set('meta[name="description"]', 'content', desc);
             set('meta[name="keywords"]', 'content', `${d.name}, ${d.name.normalize('NFD').replace(/[\u0300-\u036f]/g,'')}, ${d.skills.expertise.join(', ')}`);
@@ -202,50 +219,72 @@
         function renderHome(d) {
             document.getElementById('home-name').textContent = d.name;
 
-            // Split summary into highlight and rest
             const summary = d.summary;
             const yearsMatch = summary.match(/(\d+\+?\s*years|over a decade)/i);
             if (yearsMatch) {
                 const parts = summary.split(yearsMatch[0]);
                 document.getElementById('home-summary').innerHTML =
                     escapeHtml(parts[0]) +
-                    `<span class="text-sky-400 font-semibold">${escapeHtml(yearsMatch[0])}</span>` +
+                    `<span class="hero-highlight">${escapeHtml(yearsMatch[0])}</span>` +
                     escapeHtml(parts[1]);
             } else {
                 document.getElementById('home-summary').textContent = summary;
             }
 
-            // Current role blurb
             const current = d.experience[0];
             document.getElementById('home-current').textContent =
                 `Currently building in-vehicle infotainment at ${current.company} in ${current.location.split(',')[0]}.`;
 
-            // Highlight tags from expertise
             const tags = d.skills.expertise.slice(0, 6);
             document.getElementById('home-tags').innerHTML = tags.map(t =>
-                `<span class="mono text-xs px-3 py-1.5 bg-slate-800 text-sky-400 rounded-md border border-slate-700">${escapeHtml(t)}</span>`
+                `<span class="chip mono">${escapeHtml(t)}</span>`
             ).join('');
 
-            // About sections
             if (d.about) {
                 document.getElementById('home-about').innerHTML = d.about.map(s => `
-                    <div class="bg-slate-800/50 border border-slate-700/50 rounded-xl p-5 fade-in">
-                        <h3 class="text-sm font-semibold text-sky-400 mb-3">${escapeHtml(s.heading)}</h3>
-                        <ul class="space-y-1.5 text-sm text-slate-300">
-                            ${s.items.map(item => `<li class="flex gap-2"><span class="text-sky-400 mt-0.5">›</span>${escapeHtml(item)}</li>`).join('')}
+                    <div class="card card-hover fade-in">
+                        <h3 class="card-title-sky">${escapeHtml(s.heading)}</h3>
+                        <ul class="bullet-list">
+                            ${s.items.map(item => `<li><span class="bullet-marker" aria-hidden="true">›</span><span>${escapeHtml(item)}</span></li>`).join('')}
                         </ul>
                     </div>`).join('');
             }
 
-            // Company logos
+            if (d.aospContributions && d.aospContributions.length) {
+                document.getElementById('home-aosp').innerHTML = `
+                    <div class="card card-hover fade-in">
+                        <div class="aosp-header">
+                            <h3 class="card-title-sky" style="margin-bottom:0;">Upstream AOSP Contributions (Merged)</h3>
+                            <button type="button" class="inline-link" data-jump-tab="projects">
+                                View all projects <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                            </button>
+                        </div>
+                        <ul class="bullet-list">
+                            ${d.aospContributions.map(c => `
+                                <li>
+                                    <span class="bullet-marker" aria-hidden="true">›</span>
+                                    <span>
+                                        <a href="${escapeHtml(c.url)}" target="_blank" rel="noopener noreferrer" class="aosp-link">${escapeHtml(c.title)}</a>
+                                        <span class="aosp-repo mono">${escapeHtml(c.repo)} · CL ${escapeHtml(c.cl)}</span>
+                                    </span>
+                                </li>`).join('')}
+                        </ul>
+                    </div>`;
+            }
+
             if (d.companies) {
                 document.getElementById('home-companies').innerHTML = `
-                    <h3 class="text-sm font-semibold text-slate-400 mb-6 text-center uppercase tracking-wider">Companies I've Worked With</h3>
-                    <div class="flex flex-wrap justify-center items-center gap-8">
-                        ${d.companies.map(c => `
-                            <a href="${escapeHtml(c.url)}" target="_blank" rel="noopener" class="bg-slate-800/50 border border-slate-700/50 rounded-xl p-4 flex items-center justify-center fade-in hover:border-sky-400/50 transition-all duration-300" title="${escapeHtml(c.name)}">
-                                <img src="${escapeHtml(c.logo)}" alt="${escapeHtml(c.name)}" class="object-contain grayscale hover:grayscale-0 transition-all duration-300 opacity-70 hover:opacity-100" style="height:${c.scale ? 2.5 * c.scale : 2.5}rem">
-                            </a>`).join('')}
+                    <h3 class="subsection-heading companies-heading">Companies I've Worked With</h3>
+                    <div class="companies-grid">
+                        ${d.companies.map(c => {
+                            const bg = c.bg ? escapeHtml(c.bg) : '#ffffff';
+                            const heightStyle = c.scale ? `max-height:${(2.4 * c.scale).toFixed(2)}rem;` : '';
+                            return `
+                            <a href="${escapeHtml(c.url)}" target="_blank" rel="noopener noreferrer"
+                               class="company-tile fade-in" style="background:${bg};" title="${escapeHtml(c.name)}" aria-label="${escapeHtml(c.name)}">
+                                <img src="${escapeHtml(c.logo)}" alt="${escapeHtml(c.name)}" style="${heightStyle}">
+                            </a>`;
+                        }).join('')}
                     </div>`;
             }
         }
@@ -254,59 +293,58 @@
             document.getElementById('experience-list').innerHTML = d.experience.map(exp => {
                 const date = exp.start === exp.end ? exp.start : `${exp.start} — ${exp.end}`;
                 const rolesHtml = exp.roles
-                    ? `<div class="mt-2 space-y-1">${exp.roles.map(r =>
-                        `<div class="flex items-center gap-2 text-xs text-slate-400"><span class="text-sky-400">▸</span><span class="text-slate-300">${escapeHtml(r.title)}</span><span class="mono text-slate-500">${escapeHtml(r.period)}</span></div>`
+                    ? `<div class="roles-progression">${exp.roles.map(r =>
+                        `<div class="role-step"><span class="bullet-marker" aria-hidden="true">▸</span><span class="role-step-title">${escapeHtml(r.title)}</span><span class="role-step-period mono">${escapeHtml(r.period)}</span></div>`
                       ).join('')}</div>`
                     : '';
                 return `
-                <div class="timeline-item fade-in">
-                    <div class="bg-slate-800/50 border border-slate-700/50 rounded-xl p-6">
-                        <div class="flex flex-wrap items-start justify-between gap-2 mb-3">
+                <article class="timeline-item fade-in">
+                    <div class="card">
+                        <div class="entry-head">
                             <div>
-                                <h3 class="text-lg font-semibold text-white">${escapeHtml(exp.role)}</h3>
-                                <p class="text-sky-400 font-medium">${escapeHtml(exp.company)} — ${escapeHtml(exp.department)}</p>
+                                <h3 class="entry-role">${escapeHtml(exp.role)}</h3>
+                                <p class="entry-company">${escapeHtml(exp.company)} — ${escapeHtml(exp.department)}</p>
                             </div>
-                            <span class="mono text-xs text-slate-400 bg-slate-900 px-3 py-1 rounded-full">${escapeHtml(date)}</span>
+                            <span class="date-pill mono">${escapeHtml(date)}</span>
                         </div>
                         ${rolesHtml}
-                        <p class="text-xs text-slate-500 mb-3 ${exp.roles ? 'mt-3' : ''}"><i class="fa-solid fa-location-dot mr-1"></i>${escapeHtml(exp.location)}</p>
-                        <ul class="space-y-2 text-sm text-slate-300">
-                            ${exp.items.map(item => `<li class="flex gap-2"><span class="text-sky-400 mt-1">›</span>${escapeHtml(item)}</li>`).join('')}
+                        <p class="entry-location"><i class="fa-solid fa-location-dot" aria-hidden="true"></i>${escapeHtml(exp.location)}</p>
+                        <ul class="bullet-list">
+                            ${exp.items.map(item => `<li><span class="bullet-marker" aria-hidden="true">›</span><span>${escapeHtml(item)}</span></li>`).join('')}
                         </ul>
                     </div>
-                </div>`;
+                </article>`;
             }).join('');
         }
 
         function renderSkills(d) {
-            const colorMap = { expertise: 'sky', programming: 'emerald', tools: 'amber' };
+            const classMap = { expertise: 'text-sky-400', programming: 'text-emerald-400', tools: 'text-amber-400' };
             const labelMap = { expertise: 'Areas of Expertise', programming: 'Programming Languages', tools: 'Tools & Platforms' };
 
             let html = '';
             for (const [key, label] of Object.entries(labelMap)) {
-                const color = colorMap[key];
+                const colorClass = classMap[key];
                 html += `
                 <div class="fade-in">
-                    <h3 class="text-sm font-semibold text-slate-400 uppercase tracking-wider mb-4">${label}</h3>
-                    <div class="flex flex-wrap gap-2">
-                        ${d.skills[key].map(s => `<span class="skill-tag mono text-xs px-3 py-2 bg-slate-800 text-${color}-400 rounded-lg border border-slate-700 cursor-default">${escapeHtml(s)}</span>`).join('')}
+                    <h3 class="subsection-heading">${label}</h3>
+                    <div class="tag-cloud">
+                        ${d.skills[key].map(s => `<span class="skill-tag mono ${colorClass}">${escapeHtml(s)}</span>`).join('')}
                     </div>
                 </div>`;
             }
 
-            // Languages with progress bars
             html += `
             <div class="fade-in">
-                <h3 class="text-sm font-semibold text-slate-400 uppercase tracking-wider mb-4">Languages</h3>
-                <div class="space-y-3">
+                <h3 class="subsection-heading">Languages</h3>
+                <div class="lang-list">
                     ${d.skills.languages.map(l => `
                     <div>
-                        <div class="flex justify-between text-sm mb-1">
-                            <span class="text-slate-300">${escapeHtml(l.name)}</span>
-                            <span class="text-slate-500">${escapeHtml(l.level)}</span>
+                        <div class="lang-row">
+                            <span class="lang-name">${escapeHtml(l.name)}</span>
+                            <span class="lang-level">${escapeHtml(l.level)}</span>
                         </div>
-                        <div class="w-full h-1.5 bg-slate-700 rounded-full">
-                            <div class="h-full bg-sky-400 rounded-full" style="width: ${l.percent}%"></div>
+                        <div class="lang-bar">
+                            <div class="lang-fill" style="width:${Number(l.percent) || 0}%"></div>
                         </div>
                     </div>`).join('')}
                 </div>
@@ -317,31 +355,28 @@
 
         function renderEducation(d) {
             let html = d.education.map(edu => `
-                <div class="fade-in bg-slate-800/50 border border-slate-700/50 rounded-xl p-6">
-                    <div class="flex flex-wrap items-start justify-between gap-2 mb-2">
+                <article class="card fade-in">
+                    <div class="entry-head">
                         <div>
-                            <h3 class="text-lg font-semibold text-white">${escapeHtml(edu.degree)}</h3>
-                            <p class="text-sky-400 font-medium">${escapeHtml(edu.schoolFull || edu.school)}</p>
+                            <h3 class="entry-role">${escapeHtml(edu.degree)}</h3>
+                            <p class="entry-company">${escapeHtml(edu.schoolFull || edu.school)}</p>
                         </div>
-                        <span class="mono text-xs text-slate-400 bg-slate-900 px-3 py-1 rounded-full">${edu.start} — ${edu.end}</span>
+                        <span class="date-pill mono">${escapeHtml(edu.start)} — ${escapeHtml(edu.end)}</span>
                     </div>
-                    ${edu.coursework ? `<p class="text-sm text-slate-400 mt-3">Relevant Coursework: ${escapeHtml(edu.coursework)}</p>` : ''}
-                </div>
+                    ${edu.coursework ? `<p class="coursework">Relevant Coursework: ${escapeHtml(edu.coursework)}</p>` : ''}
+                </article>
             `).join('');
 
-            // Honors
             html += d.honors.map(h => `
-                <div class="fade-in bg-slate-800/50 border border-slate-700/50 rounded-xl p-6">
-                    <div class="flex items-center gap-3 mb-2">
-                        <div class="w-10 h-10 bg-sky-500/10 text-sky-400 rounded-lg flex items-center justify-center">
-                            <i class="fa-solid fa-trophy"></i>
-                        </div>
+                <article class="card fade-in">
+                    <div class="honor-row">
+                        <div class="icon-badge"><i class="fa-solid fa-trophy" aria-hidden="true"></i></div>
                         <div>
-                            <h3 class="text-lg font-semibold text-white">${escapeHtml(h.title)}</h3>
-                            <p class="text-sky-400 font-medium">${escapeHtml(h.subtitle)} — ${h.year}</p>
+                            <h3 class="entry-role">${escapeHtml(h.title)}</h3>
+                            <p class="entry-company">${escapeHtml(h.subtitle)} — ${escapeHtml(h.year)}</p>
                         </div>
                     </div>
-                </div>
+                </article>
             `).join('');
 
             document.getElementById('education-list').innerHTML = html;
@@ -352,29 +387,35 @@
             document.getElementById('projects-grid').innerHTML = groups.map(group => {
                 const items = d.projects.filter(p => p.group === group);
                 return `
-                <div class="mb-10">
-                    <h3 class="text-lg font-semibold text-sky-400 mb-4 border-b border-slate-700 pb-2">${escapeHtml(group)}</h3>
-                    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="project-group">
+                    <h3 class="project-group-title">${escapeHtml(group)}</h3>
+                    <div class="projects-grid">
                         ${items.map(p => {
                             let videoHtml = '';
                             if (p.url && p.url.includes('youtube.com')) {
                                 const vid = new URL(p.url).searchParams.get('v');
-                                videoHtml = `<div class="mt-4 rounded-lg overflow-hidden aspect-video"><iframe src="https://www.youtube.com/embed/${vid}" class="w-full h-full" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>`;
+                                if (vid) {
+                                    videoHtml = `
+                                    <button type="button" class="yt-facade" data-yt-id="${escapeHtml(vid)}" data-yt-title="${escapeHtml(p.name)}" aria-label="Play ${escapeHtml(p.name)} video">
+                                        <img src="https://i.ytimg.com/vi/${escapeHtml(vid)}/hqdefault.jpg" alt="${escapeHtml(p.name)} demo preview" loading="lazy">
+                                        <span class="yt-play-btn">
+                                            <span class="yt-play-circle"><i class="fa-solid fa-play" aria-hidden="true"></i></span>
+                                        </span>
+                                    </button>`;
+                                }
                             }
                             return `
-                            <div class="fade-in bg-slate-800/50 border border-slate-700/50 rounded-xl p-6 hover:border-sky-500/30 transition-colors">
-                                <div class="flex items-center gap-3 mb-3">
-                                    <div class="w-10 h-10 bg-sky-500/10 text-sky-400 rounded-lg flex items-center justify-center">
-                                        <i class="${p.icon}"></i>
-                                    </div>
-                                    <h3 class="text-lg font-semibold text-white">${escapeHtml(p.name)}</h3>
+                            <article class="card card-hover fade-in">
+                                <div class="project-card-head">
+                                    <div class="icon-badge"><i class="${escapeHtml(p.icon)}" aria-hidden="true"></i></div>
+                                    <h4 class="project-title">${escapeHtml(p.name)}</h4>
                                 </div>
-                                <p class="text-sm text-slate-400 mb-4">${escapeHtml(p.description)}</p>
-                                <div class="flex flex-wrap gap-2">
-                                    ${p.tags.map(t => `<span class="mono text-xs px-2 py-1 bg-slate-900 text-slate-400 rounded">${escapeHtml(t)}</span>`).join('')}
+                                <p class="project-desc">${escapeHtml(p.description)}</p>
+                                <div class="project-tags">
+                                    ${p.tags.map(t => `<span class="project-tag mono">${escapeHtml(t)}</span>`).join('')}
                                 </div>
                                 ${videoHtml}
-                            </div>`;
+                            </article>`;
                         }).join('')}
                     </div>
                 </div>`;
@@ -382,13 +423,16 @@
 
             if (d.aospContributions && d.aospContributions.length) {
                 document.getElementById('projects-aosp').innerHTML = `
-                    <div class="bg-slate-800/50 border border-slate-700/50 rounded-xl p-5 fade-in">
-                        <h3 class="text-sm font-semibold text-sky-400 mb-3">Merged in AOSP</h3>
-                        <ul class="space-y-2 text-sm text-slate-300">
+                    <div class="card fade-in">
+                        <h3 class="card-title-sky">Merged in AOSP</h3>
+                        <ul class="bullet-list">
                             ${d.aospContributions.map(c => `
-                                <li class="flex gap-2">
-                                    <span class="text-sky-400 mt-0.5">›</span>
-                                    <span><a href="${escapeHtml(c.url)}" target="_blank" rel="noopener" class="text-slate-300 hover:text-sky-400 transition-colors">${escapeHtml(c.title)}</a> <span class="text-slate-500 mono text-xs">${escapeHtml(c.repo)}</span></span>
+                                <li>
+                                    <span class="bullet-marker" aria-hidden="true">›</span>
+                                    <span>
+                                        <a href="${escapeHtml(c.url)}" target="_blank" rel="noopener noreferrer" class="aosp-link">${escapeHtml(c.title)}</a>
+                                        <span class="aosp-repo mono">${escapeHtml(c.repo)} · CL ${escapeHtml(c.cl)}</span>
+                                    </span>
                                 </li>`).join('')}
                         </ul>
                     </div>`;
@@ -397,38 +441,58 @@
 
         function renderContact(d) {
             document.getElementById('contact-content').innerHTML = `
-                <p class="text-slate-400 mb-8">Interested in collaborating or have a question? Feel free to reach out through any of the channels below.</p>
-                <div class="space-y-4">
-                    <a href="mailto:${escapeHtml(d.contact.email)}"
-                       class="flex items-center gap-4 p-4 bg-slate-800/50 border border-slate-700/50 rounded-xl hover:border-sky-500/30 transition-colors group">
-                        <div class="w-10 h-10 bg-sky-500/10 text-sky-400 rounded-lg flex items-center justify-center group-hover:bg-sky-500/20 transition-colors">
-                            <i class="fa-solid fa-envelope"></i>
-                        </div>
-                        <div>
-                            <p class="text-sm text-slate-400">Email</p>
-                            <p class="text-white font-medium">${escapeHtml(d.contact.email)}</p>
-                        </div>
-                    </a>
-                    <a href="${escapeHtml(d.contact.linkedin)}" target="_blank" rel="noopener noreferrer"
-                       class="flex items-center gap-4 p-4 bg-slate-800/50 border border-slate-700/50 rounded-xl hover:border-sky-500/30 transition-colors group">
-                        <div class="w-10 h-10 bg-sky-500/10 text-sky-400 rounded-lg flex items-center justify-center group-hover:bg-sky-500/20 transition-colors">
-                            <i class="fa-brands fa-linkedin"></i>
-                        </div>
-                        <div>
-                            <p class="text-sm text-slate-400">LinkedIn</p>
-                            <p class="text-white font-medium">linkedin.com/in/${escapeHtml(d.contact.linkedinHandle)}</p>
-                        </div>
-                    </a>
-                    ${d.contact.phone ? `<a href="tel:${d.contact.phone.replace(/\s/g, '')}"
-                       class="flex items-center gap-4 p-4 bg-slate-800/50 border border-slate-700/50 rounded-xl hover:border-sky-500/30 transition-colors group">
-                        <div class="w-10 h-10 bg-sky-500/10 text-sky-400 rounded-lg flex items-center justify-center group-hover:bg-sky-500/20 transition-colors">
-                            <i class="fa-solid fa-phone"></i>
-                        </div>
-                        <div>
-                            <p class="text-sm text-slate-400">Phone</p>
-                            <p class="text-white font-medium">${escapeHtml(d.contact.phone)}</p>
-                        </div>
-                    </a>` : ''}
+                <p class="contact-intro">Interested in collaborating or have a question? Feel free to reach out through any of the channels below, or open a copy of my CV.</p>
+                <div class="contact-grid">
+                    <div class="stack-md">
+                        <h3 class="subsection-heading" style="margin-bottom:0;">Direct Channels</h3>
+                        <a href="mailto:${escapeHtml(d.contact.email)}" class="contact-card">
+                            <span class="icon-badge"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span>
+                            <span>
+                                <span class="contact-label" style="display:block;">Email</span>
+                                <span class="contact-value">${escapeHtml(d.contact.email)}</span>
+                            </span>
+                        </a>
+                        <a href="${escapeHtml(d.contact.linkedin)}" target="_blank" rel="noopener noreferrer" class="contact-card">
+                            <span class="icon-badge"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></span>
+                            <span>
+                                <span class="contact-label" style="display:block;">LinkedIn</span>
+                                <span class="contact-value">linkedin.com/in/${escapeHtml(d.contact.linkedinHandle)}</span>
+                            </span>
+                        </a>
+                        ${d.contact.github ? `
+                        <a href="${escapeHtml(d.contact.github)}" target="_blank" rel="noopener noreferrer" class="contact-card">
+                            <span class="icon-badge"><i class="fa-brands fa-github" aria-hidden="true"></i></span>
+                            <span>
+                                <span class="contact-label" style="display:block;">GitHub</span>
+                                <span class="contact-value">github.com/${escapeHtml(d.contact.githubHandle)}</span>
+                            </span>
+                        </a>` : ''}
+                        ${d.contact.phone ? `
+                        <a href="tel:${escapeHtml(d.contact.phone.replace(/\s/g, ''))}" class="contact-card">
+                            <span class="icon-badge"><i class="fa-solid fa-phone" aria-hidden="true"></i></span>
+                            <span>
+                                <span class="contact-label" style="display:block;">Phone</span>
+                                <span class="contact-value">${escapeHtml(d.contact.phone)}</span>
+                            </span>
+                        </a>` : ''}
+                    </div>
+                    <div class="stack-md">
+                        <h3 class="subsection-heading" style="margin-bottom:0;">Resume / CV (PDF)</h3>
+                        <a href="./Anil_Sezgin_CV.pdf" target="_blank" rel="noopener noreferrer" class="contact-card">
+                            <span class="icon-badge"><i class="fa-regular fa-file-pdf" aria-hidden="true"></i></span>
+                            <span>
+                                <span class="contact-label" style="display:block;">Standard (ATS-friendly)</span>
+                                <span class="contact-value">Anil_Sezgin_CV.pdf</span>
+                            </span>
+                        </a>
+                        <a href="./Anil_Sezgin_CV_Photo.pdf" target="_blank" rel="noopener noreferrer" class="contact-card">
+                            <span class="icon-badge"><i class="fa-solid fa-id-badge" aria-hidden="true"></i></span>
+                            <span>
+                                <span class="contact-label" style="display:block;">With Portrait Photo</span>
+                                <span class="contact-value">Anil_Sezgin_CV_Photo.pdf</span>
+                            </span>
+                        </a>
+                    </div>
                 </div>`;
         }
 
@@ -440,26 +504,96 @@
         // ── Utility ──
         function escapeHtml(str) {
             const div = document.createElement('div');
-            div.textContent = str;
+            div.textContent = String(str);
             return div.innerHTML;
         }
 
-        // ── Tab switching ──
-        function initTabs() {
+        // ── Tab Switching with URL Hash Deep-Linking & Keyboard Nav ──
+        function activateTab(tabName, options = {}) {
+            const { updateHash = true, scrollTop = true } = options;
+            const target = VALID_TABS.includes(tabName) ? tabName : 'home';
             const tabBtns = document.querySelectorAll('.tab-btn');
             const tabContents = document.querySelectorAll('.tab-content');
 
-            tabBtns.forEach(btn => {
-                btn.addEventListener('click', () => {
-                    const target = btn.dataset.tab;
-                    tabBtns.forEach(b => b.classList.remove('active'));
-                    btn.classList.add('active');
-                    tabContents.forEach(c => c.classList.remove('active'));
-                    requestAnimationFrame(() => {
-                        document.getElementById(target).classList.add('active');
-                        triggerFadeIn(document.getElementById(target));
-                    });
+            tabBtns.forEach(b => {
+                const isActive = b.dataset.tab === target;
+                b.classList.toggle('active', isActive);
+                b.setAttribute('aria-selected', isActive ? 'true' : 'false');
+            });
+
+            tabContents.forEach(c => c.classList.remove('active'));
+            const panel = document.getElementById(target);
+            requestAnimationFrame(() => {
+                panel.classList.add('active');
+                triggerFadeIn(panel);
+            });
+
+            if (updateHash) {
+                const desiredHash = target === 'home' ? '' : `#${target}`;
+                if (window.location.hash !== desiredHash) {
+                    history.pushState(null, '', desiredHash || window.location.pathname);
+                }
+            }
+
+            if (scrollTop) {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+        }
+
+        function getTabFromHash() {
+            const raw = window.location.hash.replace(/^#/, '').toLowerCase();
+            return VALID_TABS.includes(raw) ? raw : 'home';
+        }
+
+        function initTabs() {
+            const tabBtns = Array.from(document.querySelectorAll('.tab-btn'));
+
+            tabBtns.forEach((btn, idx) => {
+                btn.addEventListener('click', () => activateTab(btn.dataset.tab));
+                btn.addEventListener('keydown', (e) => {
+                    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+                        e.preventDefault();
+                        const next = e.key === 'ArrowRight'
+                            ? (idx + 1) % tabBtns.length
+                            : (idx - 1 + tabBtns.length) % tabBtns.length;
+                        tabBtns[next].focus();
+                        activateTab(tabBtns[next].dataset.tab);
+                    }
                 });
+            });
+
+            window.addEventListener('hashchange', () => activateTab(getTabFromHash(), { updateHash: false }));
+            window.addEventListener('popstate', () => activateTab(getTabFromHash(), { updateHash: false }));
+
+            activateTab(getTabFromHash(), { updateHash: false, scrollTop: false });
+            if (window.location.hash) {
+                requestAnimationFrame(() => window.scrollTo(0, 0));
+            }
+        }
+
+        function initJumpButtons() {
+            document.addEventListener('click', (e) => {
+                const btn = e.target.closest('[data-jump-tab]');
+                if (btn) activateTab(btn.dataset.jumpTab);
+            });
+        }
+
+        function initVideoFacades() {
+            document.addEventListener('click', (e) => {
+                const facade = e.target.closest('.yt-facade');
+                if (!facade) return;
+                const vid = facade.dataset.ytId;
+                const title = facade.dataset.ytTitle || 'Project video';
+                const wrapper = document.createElement('div');
+                wrapper.className = 'yt-facade';
+                const iframe = document.createElement('iframe');
+                iframe.className = 'yt-iframe';
+                iframe.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(vid)}?autoplay=1&rel=0`;
+                iframe.title = title;
+                iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+                iframe.allowFullscreen = true;
+                wrapper.appendChild(iframe);
+                facade.replaceWith(wrapper);
             });
         }
 
@@ -468,11 +602,10 @@
             const items = container.querySelectorAll('.fade-in');
             items.forEach((item, i) => {
                 item.classList.remove('visible');
-                setTimeout(() => item.classList.add('visible'), i * 80);
+                setTimeout(() => item.classList.add('visible'), i * 60);
             });
         }
 
-        // Scroll observer
         const observer = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) entry.target.classList.add('visible');
