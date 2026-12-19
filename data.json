@@ -11,7 +11,7 @@
     "linkedinHandle": "anilsezgin",
     "location": "Gothenburg, Sweden"
   },
-  "summary": "Senior software engineer with over a decade of experience in consumer electronics, defense industry, and automotive. Expert in Embedded Android (AOSP/AAOS), Board Support Package (BSP) development, and QNX. Proven track record in leading platform-level software development across smartphones, tablets, defense systems, and next-generation automotive infotainment platforms.",
+  "summary": "Senior software engineer with over a decade of experience in consumer electronics, defense, and automotive. Expert in Embedded Android (AOSP/AAOS), Board Support Package (BSP) development, and QNX. Proven track record in leading platform-level software development across smartphones, tablets, defense systems, and next-generation automotive infotainment platforms.",
   "companies": [
     { "name": "Volvo Cars", "logo": "logos/volvo.jpeg", "url": "https://www.volvocars.com" },
     { "name": "HaleyTek AB", "logo": "logos/haleytek.jfif", "url": "https://www.haleytek.com" },
@@ -71,7 +71,7 @@
       "items": [
         "Board bring-up of Volvo Cars IVI systems on Qualcomm SA8155 and SA8255 SoCs.",
         "Integration of Qualcomm baselines and AOSP/AAOS uplifts from Google manifests.",
-        "Python automation framework for baseline integrations and AOSP uplifts, with unit and integration tests.",
+        "Python automation framework for baseline integrations and AOSP uplifts, with unit/integration tests.",
         "Boot time optimizations on QNX Hypervisor and Android VM.",
         "Debugging platform-level issues across QNX Hypervisor and Android VM.",
         "Addressing CTS/VTS failures on the platform.",
@@ -89,11 +89,11 @@
       "end": "Apr 2023",
       "location": "Kraków, Polska",
       "items": [
-        "Development and maintenance of software download applications wrapping Android's Update Engine.",
-        "Flashing tool implementation and maintenance wrapping fastboot and QDL",
+        "Development and maintenance of SWDL applications wrapping Android's Update Engine.",
+        "Flashing tool implementation and maintenance wrapping fastboot and QDL.",
         "Introducing Dynamic partitions and Virtual A/B to customer-specific software download processes.",
-        "Test implementations for software download processes with Pytest and Behave",
-        "Automation tool development for software download package creation per build wrapping Google's otatools.",
+        "Test implementations for software download processes with Pytest and Behave.",
+        "Automation tool for per-build SWDL package creation wrapping Google's otatools.",
         "Debugging platform-level issues on both QNX and Android Virtual Machine."
       ]
     },
@@ -105,9 +105,9 @@
       "end": "Sep 2021",
       "location": "Ankara, Türkiye",
       "items": [
-        "Extension and development of ExoPlayer library for real-time video streaming for cockpit HMI",
-        "Development of video player applications using GStreamer SDK, H.264 over RTP/RTSP for cameras running on Yocto",
-        "C++ driver developments on CPU cores of Xilinx Zynq 7000 for custom IPs on FPGA for image processing algorithms"
+        "Extension and development of ExoPlayer library for real-time video streaming for cockpit HMI.",
+        "Development of video player applications using GStreamer SDK, H.264 over RTP/RTSP for cameras running on Yocto.",
+        "C++ driver developments on CPU cores of Xilinx Zynq 7000 for custom IPs on FPGA for image processing algorithms."
       ]
     },
     {
@@ -124,7 +124,7 @@
         { "title": "Software Design Engineer", "period": "Dec 2013" }
       ],
       "items": [
-        "Led architectural decisions for Android OS customization on Qualcomm-based smartphones and tablets.",
+        "Led architectural decisions for Android OS customization on Qualcomm-based mobile devices.",
         "Design, development and integration of system services for manufacturing and OTA updates.",
         "Android OS bring-up on custom boards based on Qualcomm chipsets.",
         "Peripheral bring-ups of display (MIPI-DSI), audio, sensors (I2C, SPI) on Android Kernel.",
@@ -158,8 +158,8 @@
   "skills": {
     "expertise": [
       "Embedded Android (AOSP)",
-      "Android Automotive (AAOS)",
       "BSP Development",
+      "Android Automotive (AAOS)",
       "Linux Device Drivers",
       "QNX Hypervisor",
       "OTA / SWDL",

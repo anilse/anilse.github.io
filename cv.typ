@@ -6,12 +6,13 @@
 #let data = json("data.json")
 #let with-photo = sys.inputs.at("photo", default: "false") == "true"
 
-#set page(margin: (x: 1.2cm, top: 0.85cm, bottom: 0.4cm))
+#set page(margin: (x: 1.2cm, top: 0.9cm, bottom: 0.55cm))
 #set text(font: ("Segoe UI", "Carlito", "Liberation Sans", "DejaVu Sans"), size: 8.2pt, fill: rgb("#444444"))
-#set par(justify: true, leading: 0.35em)
+#set par(justify: false, leading: 0.45em)
 
 // Colors
-#let accent = rgb("#1a5c2a")
+#let accent = rgb("#1b365d")
+#let accent-light = rgb("#e8eef6")
 #let light-gray = rgb("#888888")
 
 // Helpers
@@ -37,22 +38,33 @@
 
 #let tag(body) = {
   box(
-    fill: rgb("#e8f0e8"),
+    fill: accent-light,
     radius: 3pt,
     inset: (x: 5pt, y: 2.5pt),
     text(size: 7.5pt, weight: "medium", fill: accent, body)
   )
 }
 
+#let tags(list-items) = {
+  set par(justify: false, leading: 0.65em)
+  for (i, item) in list-items.enumerate() {
+    if i > 0 { h(2.5pt, weak: true) }
+    tag(item)
+  }
+}
+
 #let divider() = {
-  v(0.5pt)
+  v(2pt)
   line(length: 100%, stroke: 0.4pt + rgb("#dddddd"))
-  v(0.5pt)
+  v(2pt)
 }
 
 #let items(..args) = {
+  set text(size: 7.7pt, fill: rgb("#3a3a3a"))
+  set par(justify: false, leading: 0.48em)
+  v(2pt)
   list(
-    indent: 6pt, body-indent: 4pt, spacing: 2.3pt,
+    indent: 6pt, body-indent: 4.5pt, spacing: 3.2pt,
     marker: text(fill: accent, size: 7pt, "›"),
     ..args,
   )
@@ -77,9 +89,9 @@
     columns: (auto, 1fr),
     column-gutter: 14pt,
     align(horizon,
-      image("cv_photo_clean.jpg", width: 66pt, height: 66pt),
+      image("cv_photo_clean.jpg", width: 60pt, height: 60pt),
     ),
-    align(horizon, header-content(true)),
+    align(horizon, header-content(false)),
   )
 } else {
   header-content(true)
@@ -89,84 +101,7 @@
 #v(1.5pt)
 
 // ── LEFT + RIGHT COLUMNS ──
-#let right-col-width = 35%
-#let gutter = 12pt
-
-// Place the right column
-#place(right, dx: 0pt, dy: 0pt,
-  block(width: right-col-width)[
-    #section("Education")
-    #for (i, edu) in data.education.enumerate() {
-      if i > 0 { divider() }
-      entry(edu.degree, edu.school, edu.start + " — " + edu.end, "")
-      v(2pt)
-    }
-
-    #section("Areas of Expertise")
-    #for (i, skill) in data.skills.expertise.enumerate() {
-      if i > 0 { h(2pt) }
-      tag(skill)
-    }
-
-    #section("Programming")
-    #for (i, lang) in data.skills.programming.enumerate() {
-      if i > 0 { h(2pt) }
-      tag(lang)
-    }
-
-    #section("Tools & Platforms")
-    #for (i, tool) in data.skills.tools.enumerate() {
-      if i > 0 { h(2pt) }
-      tag(tool)
-    }
-
-    #section("Languages")
-    #for (i, lang) in data.skills.languages.enumerate() {
-      if i > 0 { h(2pt) }
-      tag(lang.name + " — " + lang.level)
-    }
-
-    #section("Honors")
-    #for honor in data.honors {
-      grid(
-        columns: (1fr, auto),
-        column-gutter: 8pt,
-        row-gutter: 4pt,
-        text(weight: "bold", size: 9pt, honor.title),
-        align(right, text(size: 8pt, fill: light-gray, honor.year)),
-        text(fill: accent, size: 8.5pt, weight: "medium", honor.subtitle),
-      )
-      v(2pt)
-    }
-
-    #section("Projects")
-    #let groups = data.projectGroups
-    #for (i, group) in groups.enumerate() {
-      if i > 0 { v(2pt) }
-      let items = data.projects.filter(p => p.group == group)
-      let names = items.map(p => p.name).join(" / ")
-      text(weight: "bold", size: 8pt)[#names]
-      linebreak()
-      text(size: 7pt, fill: light-gray)[#group]
-      v(2pt)
-    }
-
-    #if "aospContributions" in data and data.aospContributions.len() > 0 [
-      #set par(justify: false)
-      #section("Merged in AOSP")
-      #for (i, c) in data.aospContributions.enumerate() {
-        if i > 0 { v(2pt) }
-        link(c.url)[#text(weight: "medium", size: 7.5pt)[#c.title]]
-        linebreak()
-        text(size: 6.8pt, fill: light-gray)[#c.repo · CL #c.cl]
-        v(1.5pt)
-      }
-    ]
-  ]
-)
-
-// Left column
-#block(width: 100% - right-col-width - gutter)[
+#let left-col = [
   #section("Summary")
   #data.summary
 
@@ -187,3 +122,60 @@
     items(..exp.items.map(item => [#item]))
   }
 ]
+
+#let right-col = [
+  #section("Education")
+  #for (i, edu) in data.education.enumerate() {
+    if i > 0 { divider() }
+    entry(edu.degree, edu.school, edu.start + " — " + edu.end, "")
+    v(2pt)
+  }
+
+  #section("Areas of Expertise")
+  #tags(data.skills.expertise)
+
+  #section("Programming")
+  #tags(data.skills.programming)
+
+  #section("Tools & Platforms")
+  #tags(data.skills.tools)
+
+  #section("Languages")
+  #tags(data.skills.languages.map(lang => lang.name + " — " + lang.level))
+
+  #section("Honors")
+  #for honor in data.honors {
+    entry(honor.title, honor.subtitle, honor.year, "")
+    v(2pt)
+  }
+
+  #section("Projects")
+  #let groups = data.projectGroups
+  #for (i, group) in groups.enumerate() {
+    if i > 0 { v(2pt) }
+    let items = data.projects.filter(p => p.group == group)
+    let names = items.map(p => p.name).join(" / ")
+    text(weight: "bold", size: 7.8pt)[#names]
+    linebreak()
+    text(size: 7pt, fill: light-gray)[#group]
+    v(2pt)
+  }
+
+  #if "aospContributions" in data and data.aospContributions.len() > 0 [
+    #section("Merged in AOSP")
+    #for (i, c) in data.aospContributions.enumerate() {
+      if i > 0 { v(2pt) }
+      link(c.url)[#text(weight: "medium", size: 7.5pt)[#c.title]]
+      linebreak()
+      text(size: 6.8pt, fill: light-gray)[#c.repo · CL #c.cl]
+      v(1.5pt)
+    }
+  ]
+]
+
+#grid(
+  columns: (1fr, 35%),
+  column-gutter: 14pt,
+  left-col,
+  right-col,
+)
