@@ -71,7 +71,7 @@
       "items": [
         "Co-led a 15-engineer BSP team delivering board bring-up of Volvo Cars IVI platforms (EX90, EX60, EX30) on Qualcomm SA8155 and SA8255 SoCs.",
         "Led and evolved the Python automation framework (with unit/integration tests) for Qualcomm baseline integrations and Google AOSP/AAOS uplifts, reducing integration effort by ~75% (12 → 3 engineer-weeks).",
-        "Reduced QNX Hypervisor and Android VM boot times by ~50% through startup profiling and critical-path optimization.",
+        "Optimized boot performance across QNX Hypervisor and Android VM.",
         "Drove cross-layer platform debugging across QNX Hypervisor and Android VM, resolving critical CTS/VTS compliance blockers.",
         "Enabled Secureboot and built its automation framework to harden production IVI software releases.",
         "Engineered UFS reprovisioning, partition layout optimization, and QDL tooling for automated CI/CD pipelines.",
@@ -120,7 +120,7 @@
       ],
       "items": [
         "Led Android OS customization architecture and board bring-up across Qualcomm-based smartphone and tablet product lines.",
-        "Reduced average device sleep current by ~80% (from 7–8 mA to 1.5 mA) and optimized battery charging and OS boot times.",
+        "Reduced average device sleep current by ~80% (from 7–8 mA to 1.5 mA), cut Android OS boot time by ~50%, and optimized battery charging.",
         "Developed Linux kernel device drivers and peripheral bring-ups for MIPI-DSI displays, audio, touchscreens, EMR pens, and I2C/SPI sensors.",
         "Architected system services for factory manufacturing and OTA updates, and drove Qualcomm baseline integrations.",
         "Owned platform defect resolution, CTS/VTS compliance, and Google Mobile Services (GMS) / Widevine DRM certifications."
